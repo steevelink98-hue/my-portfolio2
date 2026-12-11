@@ -24,7 +24,18 @@
     <!-- Section Veille Technologique -->
     <section class="veille-section">
         <div class="container">
-            <h2 class="section-title">Ma Veille Technologique</h2>
+            <h2 class="section-title">Mes outils de veille</h2>
+<div class="row g-3 mb-5">
+<div class="col-sm-6 col-lg-3"><div class="tool"><i class="fas fa-magnifying-glass" aria-hidden="true"></i><h3>Recherche web</h3><p>Recherches par mots-clés (Google) pour trouver et recouper une information.</p></div></div>
+<div class="col-sm-6 col-lg-3"><div class="tool"><i class="fas fa-bell" aria-hidden="true"></i><h3>Google Alerts</h3><p>Alertes par e-mail dès qu'un nouvel article correspond à mes mots-clés.</p></div></div>
+<div class="col-sm-6 col-lg-3"><div class="tool"><i class="fas fa-rss" aria-hidden="true"></i><h3>Flux RSS</h3><p>Suivi automatique des nouveaux articles de mes sites.</p></div></div>
+<div class="col-sm-6 col-lg-3"><div class="tool"><i class="fas fa-newspaper" aria-hidden="true"></i><h3>Sites spécialisés</h3><p>Cowcotland, TechPowerUp, VideoCardz, Tom's Hardware, TechSpot.</p></div></div>
+</div>
+<h2 class="section-title">Ma Veille Technologique</h2>
+<div class="search-bar">
+<input type="search" id="recherche" class="form-control" placeholder="Rechercher : RTX 5090, AMD, DLSS, 11-2026…" aria-label="Rechercher dans la veille">
+<p id="compteur" aria-live="polite"></p>
+</div>
 
 
             <!-- Tableau de veille -->
@@ -329,12 +340,68 @@ Lisuan Tech avait dévoilé son concept dès le mois de juillet 2025, nous savio
                         <tr>
                             <td>12-10-2026</td>
                             <td>NVIDIA arrêterait la production de la RTX 5090</td>
-                            <td>Le leaker MEGAsizeGPU affirme, le 10 octobre, que les futurs lots de puces GB202 seront réservés aux cartes professionnelles RTX Pro. La RTX 5090 (21 760 cœurs CUDA, 32 Go de GDDR7) utilise cette puce. Une seconde fuite indique que la RTX 5080 24 Go deviendrait la carte GeForce la plus haut de gamme et que la RTX 5080 16 Go serait arrêtée. NVIDIA n'a rien confirmé, et un arrêt des nouvelles puces n'implique pas la disparition immédiate des cartes en rayon.</td>
+                            <td>Le leaker MEGAsizeGPU affirme, le 10 octobre, que les futurs lots de puces GB202 seront réservés aux cartes professionnelles RTX Pro. La RTX 5090 (21 760 cœurs CUDA, 32 Go de GDDR7) utilise cette puce. Une seconde fuite indique que la RTX 5080 24 Go deviendrait la carte GeForce la plus haut de gamme et que la RTX 5080 16 Go serait arrêtée. NVIDIA n'a rien confirmé, et un arrêt des nouvelles puces n'implique pas la disparition immédiate des cartes en rayon. <strong>Mise à jour :</strong> NVIDIA a ensuite démenti l'arrêt de la RTX 5090 (<a href="https://www.igorslab.de/en/leakwatch-week-42-2026-nvidia-denies-rtx-5090-end-amd-takes-time-intel-massive-memory-capacities/" target="_blank" rel="noopener">Igor's Lab</a>).</td>
                             <td><a href="https://notebookcheck.net/Nvidia-reportedly-leaves-RTX-5090-out-in-the-cold-as-GB202-finds-a-more-lucrative-home.1420923.0.html" target="_blank">Notebookcheck</a></td>
                             <td>Recherche web</td>
                         </tr>
 
-                    </tbody>
+                    <tr>
+<td>20-10-2026</td>
+<td>La future RTX 6060 pas avant 2029 ?</td>
+<td>Selon une rumeur, la RTX 6060 n'arriverait probablement pas avant 2029 et serait moins performante que la PS6. L'écart entre les générations s'allongerait à cause de l'IA et de la pénurie de mémoire. Rien n'est confirmé par NVIDIA.</td>
+<td><a href="https://www.techspot.com/tag/graphics%20card/" target="_blank" rel="noopener">TechSpot</a></td>
+<td>Recherche web</td>
+</tr>
+<tr>
+<td>30-10-2026</td>
+<td>AMD préparerait une nouvelle hausse des Radeon en novembre</td>
+<td>AMD augmenterait encore le prix des kits GPU + GDDR6 vendus à ses partenaires, en raison du coût de la mémoire. Les prix en magasin pourraient monter pendant les fêtes. Information non confirmée.</td>
+<td><a href="https://www.tweaktown.com/news/114405/amd-reportedly-plans-another-radeon-price-increase-in-november-as-gddr6-memory-costs-rise/index.html" target="_blank" rel="noopener">TweakTown</a></td>
+<td>Recherche web</td>
+</tr>
+<tr>
+<td>03-11-2026</td>
+<td>Jusqu'à 500 $ de hausse sur les RTX 50</td>
+<td>Des fabricants comme Colorful relèvent leurs tarifs en Chine sur toute la gamme RTX 50, avec les plus fortes hausses sur le haut de gamme. Il s'agit de prix distributeurs rapportés, pas d'une annonce de NVIDIA.</td>
+<td><a href="https://www.techpowerup.com/354427/nvidia-geforce-rtx-50-series-scheduled-for-up-to-usd-500-price-hike-this-week" target="_blank" rel="noopener">TechPowerUp</a></td>
+<td>Recherche web</td>
+</tr>
+<tr>
+<td>10-11-2026</td>
+<td>Faille de sécurité dans les pilotes graphiques AMD</td>
+<td>AMD publie le bulletin AMD-SB-4026 (CVE-2026-48479) : un shader malveillant envoyé via WebGPU dans un navigateur peut provoquer un accès mémoire hors limites. Il est conseillé de mettre à jour ses pilotes.</td>
+<td><a href="https://www.amd.com/en/resources/product-security/bulletin/amd-sb-4026.html" target="_blank" rel="noopener">AMD</a></td>
+<td>Recherche web</td>
+</tr>
+<tr>
+<td>17-11-2026</td>
+<td>FSR 4.1.2 arrive sur les Radeon RX 6000 avec Unreal Engine</td>
+<td>AMD met à jour son plugin FSR pour Unreal Engine 5.3 à 5.8. L'upscaling par machine learning devient disponible sur les RX 6000 et certains processeurs Ryzen, pour les jeux dont les développeurs intègrent le plugin.</td>
+<td><a href="https://gpuopen.com/learn/amd-fsr-ue-plugin-412/" target="_blank" rel="noopener">GPUOpen</a></td>
+<td>Recherche web</td>
+</tr>
+<tr>
+<td>25-11-2026</td>
+<td>NVIDIA réduirait encore l'approvisionnement des GPU gaming</td>
+<td>Les partenaires recevraient 20 à 30 % de puces en moins entre novembre 2026 et janvier 2027, ce qui pourrait aggraver la pénurie et les prix. Information issue du forum Board Channels, non confirmée.</td>
+<td><a href="https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4" target="_blank" rel="noopener">VideoCardz</a></td>
+<td>Recherche web</td>
+</tr>
+<tr>
+<td>01-12-2026</td>
+<td>NVIDIA aurait un calendrier pour les RTX 60 « Rubin »</td>
+<td>Le leaker Kopite7kimi indique que NVIDIA a désormais un calendrier de sortie pour les cartes GeForce basées sur Rubin. En septembre, il évoquait 2028 et n'a pas précisé si cette date reste valable.</td>
+<td><a href="https://videocardz.com/newz/nvidia-reportedly-has-a-release-schedule-for-geforce-rtx-60-rubin-gpus" target="_blank" rel="noopener">VideoCardz</a></td>
+<td>Recherche web</td>
+</tr>
+<tr>
+<td>10-12-2026</td>
+<td>NVIDIA relancerait la production de la RTX 3070 Ti</td>
+<td>Après le retour de la RTX 3060, la RTX 3070 Ti serait à son tour relancée pour compenser le manque de RTX 50. Les livraisons débuteraient fin décembre 2026 ou début janvier 2027. Rumeur à confirmer.</td>
+<td><a href="https://videocardz.com/newz/nvidia-reportedly-restarting-geforce-rtx-3070-ti-production" target="_blank" rel="noopener">VideoCardz</a></td>
+<td>Recherche web</td>
+</tr>
+</tbody>
                 </table>
             </div>
         </div>
